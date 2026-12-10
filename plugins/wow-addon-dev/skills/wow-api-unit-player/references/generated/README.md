@@ -5,7 +5,7 @@ These are complete extracted source schemas for this domain at the commits pinne
 | Target | Declarations | Source schemas |
 |---|---:|---|
 | retail | 878 | [catalog.json](catalog.json) |
-| forever | 914 | [catalog.json](catalog.json) |
+| forever | 915 | [catalog.json](catalog.json) |
 | classic | 649 | [catalog.json](catalog.json) |
 
 Use the [package-local query tool](../../../wow-api-index/scripts/query.mjs) (for example `node ../../../wow-api-index/scripts/query.mjs forever --domain wow-api-unit-player --list`) to retrieve a named function, event, structure, enum, callback type or predicate without reading the entire file. The [catalogue guide](../../../wow-api-index/references/CURRENT-REFERENCES.md) describes querying, schema representation and evidence status.

@@ -9655,6 +9655,7 @@
 ["RequiresNonSecretAura","precondition","wow-api-lua-environment","Data:SecretPredicates","rf",""],
 ["RequiresNonSecretAura","precondition","wow-api-unit-player","C_UnitAuras","c",""],
 ["RequiresNonSecureCVar","precondition","wow-api-settings-system","C_CVar","rf",""],
+["RequiresPlayerPositionAccess","precondition","wow-api-unit-player","Data:UnitPredicates","f",""],
 ["RequiresRecentAllies","precondition","wow-api-social-chat","C_RecentAllies","rfc",""],
 ["RequiresRestrictedAbbreviationBreakpoints","precondition","wow-lua-api","Data:LocalizationShared","rfc",""],
 ["RequiresScriptObjectAlphaAccess","precondition","wow-api-lua-environment","Data:SecretPredicates","rfc",""],

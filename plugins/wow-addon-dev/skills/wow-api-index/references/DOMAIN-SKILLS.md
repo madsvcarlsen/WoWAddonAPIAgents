@@ -16,7 +16,7 @@ Every domain below exists. Generated-schema completeness is measured against pin
 | [wow-api-settings-system](../../wow-api-settings-system/SKILL.md) | 338 / 384 / 279 | [source schemas](../../wow-api-settings-system/references/generated/README.md) |
 | [wow-api-spells-abilities](../../wow-api-spells-abilities/SKILL.md) | 342 / 364 / 269 | [source schemas](../../wow-api-spells-abilities/references/generated/README.md) |
 | [wow-api-talents](../../wow-api-talents/SKILL.md) | 261 / 278 / 140 | [source schemas](../../wow-api-talents/references/generated/README.md) |
-| [wow-api-unit-player](../../wow-api-unit-player/SKILL.md) | 878 / 914 / 649 | [source schemas](../../wow-api-unit-player/references/generated/README.md) |
+| [wow-api-unit-player](../../wow-api-unit-player/SKILL.md) | 878 / 915 / 649 | [source schemas](../../wow-api-unit-player/references/generated/README.md) |
 | [wow-api-widget](../../wow-api-widget/SKILL.md) | 1627 / 1645 / 1528 | [source schemas](../../wow-api-widget/references/generated/README.md) |
 | [wow-api-xml-schema](../../wow-api-xml-schema/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
 | [wow-client-targets](../../wow-client-targets/SKILL.md) | 0 / 0 / 0 | Workflow or non-generated surface; see skill |
@@ -572,6 +572,7 @@ These domains are stored directly under `wow-api-index` to keep skill discovery 
 | `Data:UnitAuraShared` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:UnitConstants` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:UnitHealPredictionCalculatorShared` | wow-api-unit-player | client-system | retail, forever, classic |
+| `Data:UnitPredicates` | wow-api-unit-player | client-system | forever |
 | `Data:UnitSexConstants` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:UnitShared` | wow-api-unit-player | client-system | retail, forever, classic |
 | `Data:ValidateNameConstants` | wow-lua-api | client-system | retail, forever, classic |
