@@ -6,7 +6,7 @@
   "scope": "Complete generated declaration schemas at pinned commits. Handwritten Lua/FrameXML, XML definitions, macro grammar and runtime-only exports are separate surfaces.",
   "statusMeaning": "Source declaration is verified by extraction; loading, runtime behavior and addon access remain unknown unless a curated reference supplies separate evidence. Environment All is not addon permission. CallbackEvent is not a frame-event subscription.",
   "representation": "Declarations shared identically across targets are stored once per domain in catalog.json with per-target source location and system mappings. Evidence and system metadata are hoisted per domain. luaExpression preserves unevaluated Lua expressions; luaStringBody preserves escaped Lua string bodies without executing them.",
-  "ownerConfigHash": "2b372a45051970b486be9f12e3e7b77bb2a31bd1cb71daaef2ef6ffb4bbb8f41",
+  "ownerConfigHash": "32e1bde1363382c2e4754342469e50aab4cdaff840e991f96875ccb02c355d83",
   "targets": {
     "retail": {
       "branch": "live",
@@ -28,10 +28,10 @@
     },
     "forever": {
       "branch": "forever",
-      "commit": "d9c22e32cb240afb82bb2ecefbb78ef935333f59",
-      "version": "1.60.1.71139",
-      "sourceFiles": 642,
-      "records": 10260,
+      "commit": "733304ddcbc8d5253be566457fd2e95f59985d76",
+      "version": "1.60.1.71346",
+      "sourceFiles": 643,
+      "records": 10261,
       "kinds": {
         "callbacktype": 21,
         "constants": 66,
@@ -39,7 +39,7 @@
         "event": 1816,
         "function": 5147,
         "method": 1477,
-        "precondition": 37,
+        "precondition": 38,
         "secret": 24,
         "structure": 772
       }
@@ -546,7 +546,7 @@
     {
       "owner": "wow-api-map-navigation",
       "path": "wow-api-index/references/domains/wow-api-map-navigation/generated/catalog.json",
-      "sha256": "a0e92663b8a556bd4c2d632d06a0008b49fcf0d0f576d6c7c365886d422e2874",
+      "sha256": "42918b9ac0994d49b8ad1248db569d945aeb9723c0cc71d9057afd15159c65ea",
       "targets": {
         "retail": {
           "records": 258,
@@ -978,7 +978,7 @@
     {
       "owner": "wow-api-unit-player",
       "path": "wow-api-unit-player/references/generated/catalog.json",
-      "sha256": "1e5578b83564861f132f8412c71b5bc3c57594747eb2541772c8064efe2869b1",
+      "sha256": "eec798ff96e1e306aed23a86a065e15588af4d4c353cd9dc194b9986fb770c51",
       "targets": {
         "retail": {
           "records": 878,
@@ -993,14 +993,14 @@
           }
         },
         "forever": {
-          "records": 914,
+          "records": 915,
           "kinds": {
             "constants": 4,
             "enumeration": 28,
             "event": 193,
             "function": 592,
             "method": 47,
-            "precondition": 1,
+            "precondition": 2,
             "structure": 49
           }
         },
@@ -1046,7 +1046,7 @@
     {
       "owner": "wow-api-widget",
       "path": "wow-api-widget/references/generated/catalog.json",
-      "sha256": "22793d284c12f6cbf3a4b68f748f95805fd2e715e58e983b3816bdb47aa30b81",
+      "sha256": "7ea501666ba5058de54bab0bd54ef25f1a86194a06f15c06648bd5abcea034b9",
       "targets": {
         "retail": {
           "records": 1627,
@@ -1165,11 +1165,11 @@
   ],
   "symbolIndex": {
     "path": "wow-api-index/references/generated/symbols.json",
-    "sha256": "4986c04194767a2e9db91c690c4deb53b91bc033f616ad0fff6840846e1afe49"
+    "sha256": "aa9f4e08690328f16b02f8c6ebc5da38358d339b19491cb91d5c7ee976f9b5f3"
   },
   "provenance": {
     "path": "wow-api-index/references/generated/provenance.json",
-    "sha256": "9a4c14ae70bfc531135287baff3248cebd1d6eda538213b690f9d7fff4ac69b4"
+    "sha256": "afc208d9843f492895e39ace0f73f17dc66ac3bd21000b96689ccd214dc8de36"
   },
   "artifacts": [
     {
@@ -1270,7 +1270,7 @@
     },
     {
       "path": "wow-api-unit-player/references/generated/README.md",
-      "sha256": "146b59a7ccacc1dc5e1cb3232a936301e40ca20148d1f4b6e93dbbdf5ed1ce5a"
+      "sha256": "a92c4204d30434ebccface5f884b3f59489dd2eb3d498d3f8b06f2bd0cd69b3a"
     },
     {
       "path": "wow-api-index/references/domains/wow-api-weekly-rewards/generated/README.md",
@@ -1294,7 +1294,7 @@
     },
     {
       "path": "wow-api-index/references/DOMAIN-SKILLS.md",
-      "sha256": "56f4b80a70a1eb506be2eec42f3ddd20a5815c5acf0295d525dd02c7db31ccdf"
+      "sha256": "765b547c9cb675084321e6feb2a8ef230376279846464237c48471e9c65c0328"
     },
     {
       "path": "wow-api-events/references/EVENTS-A-F.md",
@@ -1306,7 +1306,7 @@
     },
     {
       "path": "wow-api-events/references/EVENTS-M-R.md",
-      "sha256": "6b60c9617f4a0a1fe5a5a76b8653439179e131659b3e1aeefcab1f9e2e5623a1"
+      "sha256": "2bac6333297111d303da84df832ba53e021e3c03ec29789db601ae78cab6ae8f"
     },
     {
       "path": "wow-api-events/references/EVENTS-S-Z.md",

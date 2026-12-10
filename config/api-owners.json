@@ -2058,6 +2058,10 @@
       "owner": "wow-api-unit-player",
       "classification": "client-system"
     },
+    "Data:UnitPredicates": {
+      "owner": "wow-api-unit-player",
+      "classification": "client-system"
+    },
     "Data:UnitSexConstants": {
       "owner": "wow-api-unit-player",
       "classification": "client-system"
@@ -5101,6 +5105,10 @@
       "classification": "client-system"
     },
     "UnitHealPredictionCalculatorSharedDocumentation.lua": {
+      "owner": "wow-api-unit-player",
+      "classification": "client-system"
+    },
+    "UnitPredicatesDocumentation.lua": {
       "owner": "wow-api-unit-player",
       "classification": "client-system"
     },
